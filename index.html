@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>锋镝官方网站｜秦末单机开放世界角色扮演游戏</title>
+<meta name="description" content="公元前209年，从咸阳街头出发。招兵、策马、列阵，亲自带队上阵。在《锋镝》官网观看玩法宣传片和 Windows 开发版实机演示。">
+<meta name="theme-color" content="#0b2024">
+<link rel="icon" href="assets/icon.png"><link rel="stylesheet" href="style.css">
+<script defer src="config.js"></script><script defer src="site.js"></script>
+</head>
+<body>
+<svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
+<symbol id="scroll" viewBox="0 0 24 24"><path d="M5 3h14a2 2 0 0 1 2 2v3h-4M5 3a2 2 0 0 1 2 2v12H2v2a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V5a2 2 0 0 1 2-2M5 3a2 2 0 0 0-2 2v3h4m3 0h4m-4 4h4m-4 4h2"/></symbol>
+<symbol id="right" viewBox="0 0 24 24"><path d="M2 12h19m-7-7 7 7-7 7"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="M4 4l16 16M4 20 20 4"/></symbol>
+<symbol id="flourish" viewBox="0 0 86 16"><path d="M0 8h60l7-5 7 5-7 5-7-5h25M51 8l7-5 7 5-7 5z"/><path d="m76 8 4-3 4 3-4 3z" fill="currentColor"/></symbol>
+<symbol id="win" viewBox="0 0 22 22"><path d="M1 4l8-1v7H1zm9.5-1.2L21 1v9H10.5zM1 11.5h8v7.3l-8-1.2zm9.5 0H21V21l-10.5-1.9z" stroke="none" fill="currentColor"/></symbol>
+</defs></svg>
+<header id="header"><a class="brand" href="#home" aria-label="锋镝首页"><img src="assets/fengdi.svg" alt="锋镝"></a>
+<nav id="nav" aria-label="网站导航"><a href="#home" aria-current="page">首页</a><a href="#features">游戏特色</a><a href="#media">实机影像</a><a href="#letter">开发者手记</a><a href="#faq">常见问题</a></nav>
+<button class="reserve" data-reserve><svg><use href="#scroll"/></svg><span>预约情报</span></button>
+<button id="menu" aria-label="打开导航" aria-expanded="false" aria-controls="nav"><i></i><i></i><i></i></button></header>
+<main>
+<section id="home" class="hero" aria-label="锋镝">
+<picture><source media="(max-aspect-ratio: 9/10)" srcset="assets/qin-mobile.jpg"><img class="art" alt="暮色中的秦军骑士与身后迎风飘扬的战旗" src="assets/qin.jpg" fetchpriority="high"></picture>
+<div class="haze"></div><div id="embers" aria-hidden="true"></div>
+<div class="hero-copy">
+<h1><img src="assets/fengdi.svg" alt="锋镝"><span class="seal">秦末</span></h1>
+<div class="motto"><svg><use href="#flourish"/></svg><span>一介布衣<em>，</em>逐鹿天下</span><svg><use href="#flourish"/></svg></div>
+<button class="primary" data-video="trailer"><i class="play"></i>观看宣传片</button>
+<div class="platform"><svg><use href="#win"/></svg>Windows PC <b></b> 单机开放世界角色扮演</div>
+</div>
+<a href="#features" class="explore">向下探索<svg viewBox="0 0 52 27"><path d="m2 3 24 14L50 3M13 14l13 8 13-8"/><path d="m26 3 4 4-4 4-4-4z" fill="currentColor"/></svg></a>
+<button class="teaser" data-video="gameplay" aria-label="播放实机演示，从咸阳到断原寨"><img src="assets/battle.jpg" alt=""><i class="play"></i><span>实机演示<small>01:59</small></span></button>
+</section>
+<section id="features" class="paper"><div class="wrap">
+<div class="section-title"><small>公元前二〇九年 · 咸阳</small><h2>游戏特色</h2></div>
+<div class="feature-layout"><div class="feature-text"><div id="choices" aria-label="选择玩法"></div><div id="feature-copy" aria-live="polite"><h3></h3><p></p></div><button class="text-link" data-video="gameplay">观看完整实机演示 <svg><use href="#right"/></svg></button></div>
+<button class="feature-shot" aria-label="放大游戏截图"><img id="feature-img" alt="" loading="lazy"><span class="zoom">＋</span></button></div>
+</div></section>
+<section id="media" class="ink"><div class="wrap"><div class="section-title"><small>Windows 开发版</small><h2>实机影像</h2></div>
+<div class="films"><button data-video="trailer"><img src="assets/rider.jpg" alt="" loading="lazy"><i class="play"></i><span><small>玩法宣传片　 /　01:26</small>出咸阳</span></button>
+<button data-video="gameplay"><img src="assets/battle.jpg" loading="lazy" alt=""><i class="play"></i><span><small>实机演示　 /　01:59</small>从咸阳到断原寨</span></button></div>
+<div class="gallery-head"><h3>游戏截图</h3><div class="line"></div><button aria-label="上一组截图" data-step="-1"><svg><use href="#right"/></svg></button><button aria-label="下一组截图" data-step="1"><svg><use href="#right"/></svg></button></div>
+<div id="gallery"></div></div></section>
+<section id="letter" class="paper"><div class="wrap letter-layout"><div class="letter-art"><img src="assets/qin-mobile.jpg" loading="lazy" alt="夕阳下的秦骑"></div><article><div class="section-title"><small>开发者手记</small><h2>出城，回头看一眼</h2></div>
+<p>每次骑马出城，我总会回头看一眼。刚才在坊口招来的那几个人，还跟得上吗？</p>
+<p>做《锋镝》时，我花了不少时间看马走路。横着停在坡上，四只蹄子踩的地方有高有低，马背却得稳住。把马头转向坡顶，再看它怎么屈起前腿，我才发现同一块地，换个方向就得重新琢磨。</p>
+<p>后来我发现，自己回头看得最多的地方，是离寨门还有一段路的时候。身后只有马蹄声，我会先收一收缰绳。等听见步兵的脚步，才敢把镜头转回去。希望你带人出城时，也会有这样一个愿意停下来等一等的时刻。</p><div class="sign">镝与刀锋工作室</div></article></div></section>
+<section id="faq" class="ink"><div class="wrap"><div class="section-title"><small>写给初次出城的你</small><h2>常见问题</h2></div>
+<details open><summary>《锋镝》是一款怎样的游戏？</summary><p>这是一款以秦末为背景的单机开放世界角色扮演游戏。你可以在咸阳接信跑商、结识同伴，也可以招募士卒，骑马出城，亲自指挥一场战斗。</p></details>
+<details><summary>在哪个平台可以玩？何时开放测试？</summary><p>这里展示的是 Windows PC 开发版。测试时间、参与方式和下载入口以工作室在 TapTap 发布的公告为准。预约不保证取得测试资格。</p></details>
+<details><summary>开局就要打仗吗？</summary><p>你可以先去驿站接信，或到酒肆找伙伴。选寒门出身，身上有布衣和三百钱。选军户出身，则有剑、盾和轻甲。</p></details>
+<details><summary>怎样控制马速，等步兵归队？</summary><p>轻点 W 或 S 逐档加减速，松键后保持步速。双击 W 催马，双击 S 急停。步兵、骑兵各有脚程，在野外安全处按 T 可以休整等候。</p></details>
+<details><summary>游戏售价和最低配置是多少？</summary><p>售价、收费方式和最低配置尚未公布。开发版实机录像仅供了解玩法。</p></details>
+<button class="primary" data-reserve><svg><use href="#scroll"/></svg><span>预约情报</span></button></div></section>
+</main>
+<footer><img src="assets/fengdi.svg" loading="lazy" alt="锋镝"><span>© 镝与刀锋工作室</span><a href="#home">返回顶部 ↑</a></footer>
+<dialog id="viewer" aria-labelledby="view-title"><div class="bar"><h3 id="view-title"></h3><button class="close" aria-label="关闭"><svg><use href="#close"/></svg></button></div><video controls playsinline preload="none" hidden></video><div class="slide" hidden><img alt=""><button data-step="-1" aria-label="上一张"><svg><use href="#right"/></svg></button><button data-step="1" aria-label="下一张"><svg><use href="#right"/></svg></button></div></dialog>
+<dialog id="booking" aria-labelledby="booking-title"><button class="close" aria-label="关闭"><svg><use href="#close"/></svg></button><img src="assets/icon.png" alt=""><h2 id="booking-title">锋镝 · 预约情报</h2><p>TapTap 预约入口尚未开放。<br>请在 TapTap 搜索「锋镝」，认准<br>镝与刀锋工作室。</p><a class="primary" target="_blank" rel="noopener noreferrer" href="https://www.taptap.cn/search/%E9%94%8B%E9%95%9D">去 TapTap 搜索 ↗</a></dialog>
+</body></html>
